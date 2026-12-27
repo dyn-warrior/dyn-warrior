@@ -28,9 +28,9 @@
   <tr>
     <td width="50%" valign="top">
       <h4>Good trips are hard to find off the tourist map.</h4>
-      <p>So I built <a href="https://github.com/dyn-warrior/NomadiCircle"><b>NomadiCircle</b></a>, a travel site for places like Mechuka, Spiti and Ziro, with local stays and stories.</p>
+      <p>So I built <a href="https://nomadicircle.vercel.app"><b>NomadiCircle</b></a>, a travel site for places like Mechuka, Spiti and Ziro, with local stays and stories.</p>
       <p><code>React</code> <code>Tailwind</code> <code>Google Sheets API</code></p>
-      <a href="https://nomadicircle.vercel.app">Visit</a> · <a href="https://github.com/dyn-warrior/NomadiCircle">Code</a>
+      <a href="https://nomadicircle.vercel.app">Visit</a>
     </td>
     <td width="50%" valign="top">
       <h4>Watching 20 stock charts by hand is slow.</h4>
